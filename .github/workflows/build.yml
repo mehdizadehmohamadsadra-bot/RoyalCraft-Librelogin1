@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "RoyalCraft-LibreLogin-GitHub-Source-Final.zip"
+      - "RoyalCraft-LibreLogin-Full-Source-Fixed.zip"
       - ".github/workflows/build.yml"
 
 jobs:
@@ -15,7 +15,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Java 21
+      - name: Setup Java 21
         uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -23,14 +23,14 @@ jobs:
 
       - name: Extract source
         run: |
-          unzip -q RoyalCraft-LibreLogin-GitHub-Source-Final.zip
+          unzip -q RoyalCraft-LibreLogin-Full-Source-Fixed.zip
           test -f LibreLogin-0.24.0/pom.xml
 
       - name: Build with Maven
         working-directory: LibreLogin-0.24.0
         run: mvn -U clean package -DskipTests
 
-      - name: Upload JAR files
+      - name: Upload build artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
