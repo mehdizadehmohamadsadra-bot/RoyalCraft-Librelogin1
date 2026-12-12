@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "RoyalCraft-LibreLogin-Full-Source-Version-Fixed.zip"
+      - "RoyalCraft-LibreLogin-Color-Messages-Whitelist-Ready.zip"
       - ".github/workflows/build.yml"
 
 jobs:
@@ -23,7 +23,7 @@ jobs:
 
       - name: Extract source
         run: |
-          unzip -q RoyalCraft-LibreLogin-Full-Source-Version-Fixed.zip
+          unzip -q RoyalCraft-LibreLogin-Color-Messages-Whitelist-Ready.zip
           test -f LibreLogin-0.24.0/pom.xml
 
       - name: Build with Maven
