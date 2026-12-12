@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "RoyalCraft-LibreLogin-Phone-Reset-Added.zip"
+      - "RoyalCraft-LibreLogin-Logout-Limbo-Fix.zip"
       - ".github/workflows/build.yml"
 
 jobs:
@@ -24,11 +24,11 @@ jobs:
       - name: Check ZIP file
         run: |
           ls -la
-          test -f RoyalCraft-LibreLogin-Phone-Reset-Added.zip
+          test -f RoyalCraft-LibreLogin-Logout-Limbo-Fix.zip
 
       - name: Extract source
         run: |
-          unzip -q RoyalCraft-LibreLogin-Phone-Reset-Added.zip
+          unzip -q RoyalCraft-LibreLogin-Logout-Limbo-Fix.zip
           find . -name pom.xml
           test -f LibreLogin-0.24.0/pom.xml
 
