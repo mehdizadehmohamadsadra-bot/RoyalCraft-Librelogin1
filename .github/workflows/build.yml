@@ -24,11 +24,11 @@ jobs:
       - name: Check ZIP file
         run: |
           ls -la
-          test -f RoyalCraft-LibreLogin-Logout-Limbo-Fix.zip
+          test -f RoyalCraft-LibreLogin-NanoLimbo-Compatibility-Fix.zip
 
       - name: Extract source
         run: |
-          unzip -q RoyalCraft-LibreLogin-Logout-Limbo-Fix.zip
+          unzip -q RoyalCraft-LibreLogin-NanoLimbo-Compatibility-Fix.zip
           find . -name pom.xml
           test -f LibreLogin-0.24.0/pom.xml
 
