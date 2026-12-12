@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "RoyalCraft-LibreLogin-Color-Messages-Whitelist-Ready.zip"
+      - "RoyalCraft-LibreLogin-Command-Whitelist-Implemented.zip"
       - ".github/workflows/build.yml"
 
 jobs:
@@ -20,10 +20,11 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
+          cache: maven
 
       - name: Extract source
         run: |
-          unzip -q RoyalCraft-LibreLogin-Color-Messages-Whitelist-Ready.zip
+          unzip -q RoyalCraft-LibreLogin-Command-Whitelist-Implemented.zip
           test -f LibreLogin-0.24.0/pom.xml
 
       - name: Build with Maven
