@@ -20,11 +20,16 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-          cache: maven
+
+      - name: Check ZIP file
+        run: |
+          ls -la
+          test -f RoyalCraft-LibreLogin-Command-Whitelist-Implemented.zip
 
       - name: Extract source
         run: |
           unzip -q RoyalCraft-LibreLogin-Command-Whitelist-Implemented.zip
+          find . -name pom.xml
           test -f LibreLogin-0.24.0/pom.xml
 
       - name: Build with Maven
