@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "RoyalCraft-LibreLogin-Logout-Limbo-Fix.zip"
+      - "RoyalCraft-LibreLogin-NanoLimbo-Compatibility-Fix.zip"
       - ".github/workflows/build.yml"
 
 jobs:
